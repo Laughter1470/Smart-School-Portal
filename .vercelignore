@@ -1,0 +1,6 @@
+*.md
+.git
+.gitignore
+node_modules
+.env.local
+.env.*.local
